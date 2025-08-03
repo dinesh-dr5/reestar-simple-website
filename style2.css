@@ -1,0 +1,84 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.main {
+    margin: 50px;
+}
+
+.Section-one {
+    background-color: black;
+    color: white;
+    padding: 5px;
+
+}
+
+.Section-one__head,
+.Section-one__contact {
+    padding: 10px;
+    text-align: center;
+
+}
+
+.Section-one__contact a {
+    text-decoration: none;
+}
+
+.Section-three {
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+
+}
+
+.Section-three__tablation,.Section-two
+ {
+    text-align: center;
+}
+
+.Section-three__table
+ {
+    padding: 10px;
+
+}
+
+.Section-three__send {
+    background-color: yellow;
+    color: black;
+    width: 300px;
+    padding: 5px;
+    margin-left: 35px;
+    border: none;
+    cursor: pointer;
+
+}
+
+.Section-two__card {
+    border: solid black 2px;
+    width: 200px;
+    margin: 10px;
+    padding: 5px;
+    vertical-align: top;
+    display: inline-block;
+    height: 450px;
+    
+}
+
+.Section-two__card img
+ {
+    width: 200px;
+    height: 300px;
+}
+
+
+.Section-two__card button
+ {
+    background-color: black;
+    color: white;
+    height: 20px;
+    margin: 20px;
+    cursor: pointer;
+}
