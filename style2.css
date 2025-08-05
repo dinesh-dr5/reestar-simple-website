@@ -1,84 +1,66 @@
-* {
-    padding: 0px;
+*{
     margin: 0px;
+    padding: 0px;
 }
-
-.main {
+.main{
     margin: 50px;
 }
-
-.Section-one {
+.Section-one{
     background-color: black;
     color: white;
+  }
+.Section-one__head,.Section-one__contact{
     padding: 5px;
-
-}
-
-.Section-one__head,
-.Section-one__contact {
-    padding: 10px;
     text-align: center;
 
 }
-
-.Section-one__contact a {
-    text-decoration: none;
+.Section-one__contact a{
+    color: blue;
 }
-
-.Section-three {
-    background-color: black;
-    color: white;
+.Section-two{
+    display: flex;
+    flex-wrap: wrap;
     margin-top: 20px;
-    padding: 10px;
-    text-align: center;
-
+    justify-content: center;
 }
-
-.Section-three__tablation,.Section-two
- {
-    text-align: center;
+.Section-two__card{
+  border: solid black 2px;
+  flex-basis: 200px;
+  margin: 20px;
+  padding: 10px;
+  text-align: center;
 }
-
-.Section-three__table
- {
-    padding: 10px;
-
-}
-
-.Section-three__send {
-    background-color: yellow;
-    color: black;
-    width: 300px;
-    padding: 5px;
-    margin-left: 35px;
-    border: none;
-    cursor: pointer;
-
-}
-
-.Section-two__card {
-    border: solid black 2px;
-    width: 200px;
-    margin: 10px;
-    padding: 5px;
-    vertical-align: top;
-    display: inline-block;
-    height: 450px;
-    
-}
-
-.Section-two__card img
- {
+.Section-two__card img{
     width: 200px;
     height: 300px;
 }
-
-
-.Section-two__card button
- {
+.Section-two__card button{
+    margin: 15px;
+    padding: 5px;
+    border-radius: 8px;
     background-color: black;
     color: white;
-    height: 20px;
-    margin: 20px;
+}
+.Section-three{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.Section-three__tablation{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 10px;
+    
+}
+.Section-three button{
+    background-color: yellow;
+    color: white;
+    border: none;
+    margin: 5px;
+    margin-left: 30px;
+    padding: 5px;
+    width: 300px;
     cursor: pointer;
+
 }
